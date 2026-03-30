@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+bin/
+obj/
+.vs/
+*.user
+*.log
+.venv/
+venv/
+release_artifacts/
+CODEBASE_STATE.md
+IMPL_PLAN.md
